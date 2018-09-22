@@ -1,2 +1,2 @@
 # Main
-* [Home](https://github.com/MinePoS/Documentation/wiki)
+* [Home](https://github.com/MinePoS/Documentation/wiki)*test
