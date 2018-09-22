@@ -1,7 +1,13 @@
+<style>
+summary {
+    font-size: 24px;
+}
+</style>
+
 # Main
 ### [Main](https://github.com/MinePoS/Documentation/wiki)
 <details>
-  <summary style="font-size: 24px">Home</summary>
+  <summary>Home</summary>
   <ul>
     <li><a href="https://github.com/MinePoS/Documentation/wiki#introduction">Introduction</a></li>
     <li><a href="https://github.com/MinePoS/Documentation/wiki#integrations">Integrations</a></li>
