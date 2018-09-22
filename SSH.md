@@ -18,7 +18,7 @@ After creating your profile, you'll need to fill out your host (ip), username, a
 ### Other
 If you chose not to use a client, then you'll need to use either git bash, powershell, or any other command prompt with ssh support. This guide will be descriptive for git bash.
 
-First you'll want to install [git bash](https://gitforwindows.org/) like any other program (if using powershell, it should already be installed on your computer). Once installed, open it and run `ssh ip -p port`, replacing ip with the ip you wrote down earlier, and port with the port you wrote down earlier. If your host didn't supply a port, use 22. You can then press enter, and you'll be in.
+First you'll want to install [git bash](https://gitforwindows.org/) like any other program (if using powershell, it should already be installed on your computer). Once installed, open it and run `ssh ip -p port`, replacing ip with the ip you wrote down earlier, and port with the port you wrote down earlier. If your host didn't supply a port, use 22. You can then press enter, and you'll be asked to type in a password. After typing it out, press enter once more, and you'll be in.
 
 ### Extra
 After you've logged into ssh for the first time, we suggest you secure your server. You can follow our guide, or look into other guides available on the internet.
