@@ -9,7 +9,7 @@ If using linux/macOS, I suggest you skip to Other. You won't need to install pow
 If you choose to use a client, I personally suggest Bitvise, but there are other options such as PuTTY.
 
 Bitvise is fairly straightfoward, you'll want to download the installer, and install the program like any other. Once installed, you'll be greeted with an interface similar to this one:
-![Bitvise interface](https://i.imgur.com/jN7aknU.png "Bitvise interface")
+![Bitvise interface](https://i.imgur.com/jN7aknU.png "Bitvise interface")<br/>
 The first thing you'll want to do is create a new profile. Upon clicking the button to create a new profile (located on the left sidebar of Bitvise), an explorer window will open, you'll then want to navigate to the folder you want your profile to save in.
 
 After creating your profile, you'll need to fill out your host (ip), username, and port with the login you got earlier on. Once filled out, press the login button at the bottom of Bitvise. If the connection to the server was successful, it'll prompt you with a password box. You'll want to enter the password you wrote down earlier. After logging in, a command prompt should open. This is your server's CLI (Command-line interface), if you are unfamiliar with linux, we strongly suggest you do not enter anything unless we tell you to.
