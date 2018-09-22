@@ -13,7 +13,7 @@ To install the dependencies above, you'll first want to make sure you're logged 
 apt -y install software-properties-common
 add-apt-repository -y ppa:ondrej/php
 apt update
-apt -y install letsencrypt php7.2 php7.2-cli php7.2-gd php7.2-mysql php7.2-pdo php7.2-mbstring php7.2-tokenizer php7.2-bcmath php7.2-xml php7.2-fpm php7.2-curl php7.2-zip unzip
+apt -y install letsencrypt php7.2 php7.2-cli php7.2-gd php7.2-mysql php7.2-pdo php7.2-mbstring php7.2-tokenizer php7.2-bcmath php7.2-xml php7.2-fpm php7.2-curl php7.2-zip unzip nginx
 ```
 
 Once the dependencies are installed, you can move onto [installing the files](https://github.com/MinePoS/Documentation/wiki/installing-files).
