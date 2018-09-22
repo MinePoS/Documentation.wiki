@@ -20,7 +20,7 @@ First, open up the config via:
 ```
 nano .env
 ```
-You use your arrow keys to navigate, and type like a normal text editor. To save, you press control + o, to exit, use control + x. In the config, you'll want to fill out **DB_HOST**, **DB_PORT**, **DB_DATABASE**, **DB_USERNAME**, and **DB_PASSWORD**. Then change **APP_URL** to the domain you wish to use for MinePoS, also make sure to use https.
+You use your arrow keys to navigate, and type like a normal text editor. To save, you press `control + o`, to exit, use `control + x`. In the config, you'll want to fill out **DB_HOST**, **DB_PORT**, **DB_DATABASE**, **DB_USERNAME**, and **DB_PASSWORD**. Then change **APP_URL** to the domain you wish to use for MinePoS, also make sure to use https.
 
 # Installing
 MinePoS will need to do some additional things before we can continue onto setting up nginx. We need to generate an app key, install composer dependencies, and populate the database. To do this, run these commands:
