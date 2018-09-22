@@ -6,6 +6,7 @@ In order for MinePoS to function correctly, and to actually install the software
 * Curl
 * Unzip
 * Letsencrypt
+* Composer
 
 # Installing
 To install the dependencies above, you'll first want to make sure you're logged in as root, or as a user with sudo permissions. Once you're in the server (refer to [our guide](https://github.com/MinePoS/Documentation/wiki/SSH) if you're unsure how to login), run these commands below.
