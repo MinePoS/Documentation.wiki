@@ -6,7 +6,8 @@ While the main focus is on Pterodactyl integration, we do have server mods that 
 
 Those games currently include:
 * Minecraft - Spigot, Paper
-<br/>In addition to that, MinePoS also has discord support, allowing you to forward notifications from MinePoS directly into your discord server.
+
+In addition to that, MinePoS also has discord support, allowing you to forward notifications from MinePoS directly into your discord server.
 
 ## Quick Links
 Setup | Updating | [Support](https://minepos.net/discord)
