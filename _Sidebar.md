@@ -1,7 +1,7 @@
 # Main
 ### [Main](https://github.com/MinePoS/Documentation/wiki)
 <details>
-  <summary><h3>Home</h3></summary>
+  <summary><h4>Home</h4></summary>
   <ul>
     <li><a href="https://github.com/MinePoS/Documentation/wiki#introduction">Introduction</a></li>
     <li><a href="https://github.com/MinePoS/Documentation/wiki#integrations">Integrations</a></li>
