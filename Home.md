@@ -10,4 +10,4 @@ Those games currently include:
 In addition to that, MinePoS also has discord support, allowing you to forward notifications from MinePoS directly into your discord server.
 
 ## Quick Links
-Setup | Updating | [Support](https://minepos.net/discord)
+[Installing](https://github.com/MinePoS/Documentation/wiki/Installing) | Updating | [Support](https://minepos.net/discord)
