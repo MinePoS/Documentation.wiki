@@ -6,4 +6,4 @@
 ### [Installing](https://github.com/MinePoS/Documentation/wiki/Installing)
 # Extra
 ### Tutorials
-* [SSH]()
+* [SSH](https://github.com/MinePoS/Documentation/wiki/SSH)
