@@ -3,8 +3,7 @@ Secure Socket Shell, or SSH for short, is a protocol many use to interact with t
 
 Before going ahead with any of the following, you'll need to retrieve your servers SSH login information. This could be in two places. First check the email you used to signup on the host you purchased your server from, this is where most hosts will send the login information. If it's not there, check your host's control panel. If you can't find the login in either of those places, contact your host's support. Once you've got the login, write it down somewhere safe.
 
-## Windows
-If on Windows, there's many options for you to choose from. You can either use an ssh client, or use a program such as powershell or git bash.
+If using linux/macOS, I suggest you skip to Other. You won't need to install powershell or git bash though. Use the terminal app on your computer.
 
 ### Client
 If you choose to use a client, I personally suggest Bitvise, but there are other options such as PuTTY.
