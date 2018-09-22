@@ -10,6 +10,9 @@
    - [Running](https://github.com/MinePoS/Documentation/wiki/Installer#running)
    - [Info](https://github.com/MinePoS/Documentation/wiki/Installer#info)
 2. [Manual]()
+   - [Nginx]()
+     - [Prerequisites]()
+   - [Apache2]()
 
 # Extra
 ### Tutorials
