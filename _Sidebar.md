@@ -6,9 +6,9 @@
 
 ### [Installing](https://github.com/MinePoS/Documentation/wiki/Installing)
 1. [Installer](https://github.com/MinePoS/Documentation/wiki/Installer)
-  - [Setup](https://github.com/MinePoS/Documentation/wiki/Installer#setup)
-  - [Running](https://github.com/MinePoS/Documentation/wiki/Installer#running)
-  - [Info](https://github.com/MinePoS/Documentation/wiki/Installer#info)
+   - [Setup](https://github.com/MinePoS/Documentation/wiki/Installer#setup)
+   - [Running](https://github.com/MinePoS/Documentation/wiki/Installer#running)
+   - [Info](https://github.com/MinePoS/Documentation/wiki/Installer#info)
 2. [Manual]()
 
 # Extra
