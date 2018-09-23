@@ -10,4 +10,4 @@ Before we can install MinePoS, you need to ensure that your system is capable of
 
 There is two ways to install MinePoS, the first is to do so manually, and the second is to use the installer. We suggest using the installer, but if you're experiencing issues with it, you may need to install MinePoS manually.
 
-[Manual](https://github.com/MinePoS/wiki/Manual-Install) | [Installer](https://github.com/MinePoS/Documentation/wiki/Installer)
+[Manual](https://github.com/MinePoS/Documentation/wiki/Manual-Install) | [Installer](https://github.com/MinePoS/Documentation/wiki/Installer)
