@@ -13,7 +13,8 @@
    - Nginx
      - [Prerequisites](https://github.com/MinePoS/Documentation/wiki/Nginx-Prerequisites)
      - [Files](https://github.com/MinePoS/Documentation/wiki/Installing-Files)
-   - [Apache2]()
+     - [Nginx Setup](https://github.com/MinePoS/Documentation/wiki/Nginx-Setup)
+   - Apache2
 
 # Extra
 ### Tutorials
