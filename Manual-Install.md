@@ -1,4 +1,2 @@
 # Info
-So, you wish to install MinePoS manually? Well in that case, you've got two options. You can either use Apache2, or Nginx. We (the MinePoS team) suggest you use nginx, but if you already have apache installed there's nothing wrong with choosing it over nginx.
-
-If you wish to use nginx, please use [this guide](https://github.com/MinePoS/Documentation/wiki/Nginx-Prerequisites), and use [this guide]() if using apache.
+So, you wish to install MinePoS manually? Well, no problem, our [guide](https://github.com/MinePoS/Documentation/wiki/Manual-Prerequisites) will walk you through the process step by step, for Ubuntu or CentOS. Before you continue though, why did you choose to install MinePoS manually? If it's to do with the installer not fulfilling your needs, we'd love to hear why. Please contact our [support](https://minepos.net/discord) with any issues you had.
