@@ -10,11 +10,9 @@
    - [Running](https://github.com/MinePoS/Documentation/wiki/Installer#running)
    - [Info](https://github.com/MinePoS/Documentation/wiki/Installer#info)
 2. [Manual](https://github.com/MinePoS/Documentation/wiki/Manual-Install)
-   - Nginx
-     - [Prerequisites](https://github.com/MinePoS/Documentation/wiki/Nginx-Prerequisites)
-     - [Files](https://github.com/MinePoS/Documentation/wiki/Installing-Files)
-     - [Nginx Setup](https://github.com/MinePoS/Documentation/wiki/Nginx-Setup)
-   - Apache2
+   - [Prerequisites](https://github.com/MinePoS/Documentation/wiki/Manual-Prerequisites)
+   - [Files](https://github.com/MinePoS/Documentation/wiki/Manual-Files)
+   - [Setup](https://github.com/MinePoS/Documentation/wiki/Manual-Setup)
 
 # Extra
 ### Tutorials
