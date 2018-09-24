@@ -17,3 +17,4 @@
 # Extra
 ### Tutorials
 * [SSH](https://github.com/MinePoS/Documentation/wiki/SSH)
+* [Secure Server](https://github.com/MinePoS/Documentation/wiki/Secure-Server)
