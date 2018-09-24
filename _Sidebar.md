@@ -11,6 +11,7 @@
    - [Info](https://github.com/MinePoS/Documentation/wiki/Installer#info)
 2. [Manual](https://github.com/MinePoS/Documentation/wiki/Manual-Install)
    - [Prerequisites](https://github.com/MinePoS/Documentation/wiki/Manual-Prerequisites)
+   - [MySQL](https://github.com/MinePoS/Documentation/wiki/Manual-MySQL)
    - [Files](https://github.com/MinePoS/Documentation/wiki/Manual-Files)
    - [Setup](https://github.com/MinePoS/Documentation/wiki/Manual-Setup)
 
