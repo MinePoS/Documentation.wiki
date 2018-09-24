@@ -34,4 +34,4 @@ We'll then need to change some file permissions, which is done via this command:
 chmod -R 755 storage/* bootstrap/cache public/*
 ```
 
-We can then continue onto the [nginx setup](https://github.com/MinePoS/Documentation/wiki/Nginx-Setup).
+We can then continue onto the [webserver setup](https://github.com/MinePoS/Documentation/wiki/manual-setup).
