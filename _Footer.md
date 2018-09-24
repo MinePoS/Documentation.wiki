@@ -1,1 +1,1 @@
-test
+Stuck with something, or encounter an error? Please don't hesitate to contact our [support](https://minepos.net/discord).
