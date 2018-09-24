@@ -84,12 +84,12 @@ server {
 You'll want to replace any occurrence of <domain>, with your MinePoS domain, and replace <ip> with your server's ip. If you're unsure of your server's ip, run `dig +short myip.opendns.com @resolver1.opendns.com` and it'll echo your ip.
 
 If you put your file in /etc/nginx/sites-available, run this command:
-```
+```sh
 ln -s /etc/nginx/sites-available/minepos.conf /etc/nginx/sites-enabled/minepos.conf
 ```
 
 Finally, you can restart nginx to load your nginx config.
-```
+```sh
 service nginx restart
 ```
 
