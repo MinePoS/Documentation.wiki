@@ -38,4 +38,4 @@ db: minepos
 user: minepos
 ```
 
-You can then move on to [installing the files](https://github.com/MinePoS/Documentation/wiki/installing-files).
+You can then move on to [installing the files](https://github.com/MinePoS/Documentation/wiki/manual-files).
