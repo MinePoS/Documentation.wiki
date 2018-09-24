@@ -31,6 +31,11 @@ FLUSH PRIVILEGES;
 ```
 > Remember to change the password on the second command to something secure!
 
-These commands will create a user only accessible via localhost, with a password of your choice. Then will create a database, and grant all permissions to that database to the user you made.
+These commands will create a user only accessible via localhost, with a password of your choice. Then will create a database, and grant all permissions to that database to the user you made. Make sure to save your password somewhere safe, along with this information:
+```
+host: 127.0.0.1
+db: minepos
+user: minepos
+```
 
 You can then move on to [installing the files](https://github.com/MinePoS/Documentation/wiki/installing-files).
