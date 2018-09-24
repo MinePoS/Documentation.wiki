@@ -1,4 +1,4 @@
-**Warning:** MinePoS is currently in **ALPHA**, it is recommended you do not run this software in a production environment.
+> **WARNING:** MinePoS is currently in **ALPHA**, it is recommended you do not run this software in a production environment.
 
 # Requirements
 Before we can install MinePoS, you need to ensure that your system is capable of running it. You'll need:
