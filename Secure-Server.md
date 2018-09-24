@@ -11,6 +11,8 @@ First open Bitvise and open the profile we made in the previous guide, then clic
 
 You can set a passphrase if you want, but I'm personally not a fan of them. Once you're happy with the settings there, click generate. As soon as you click generate, move your mouse around lots to ensure *random* generation of the key. This is the same with any windows SSH implementation, but may differ on other OS's.
 
+![SSH Key Generator](https://i.imgur.com/PsZ7E1Q.png)
+
 Once generated, click the ssh key in the Client Key Manager, then click export. Select `Export public key` and set the format to OpenSSH. Save it somewhere safe.
 ### Unix/Git Bash/Powershell
 Generating SSH keys is extremely simple in a terminal, run this command to generate a key pair in your current directory, replacing filename with the key name:
