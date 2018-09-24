@@ -1,22 +1,22 @@
 # SSL
 The first thing we'll need to do is get an SSL cert. This is where Letsencrypt comes in, they provide free unlimited SSL certificates for all your domains, even wildcard certificates. We'll just be making a certificate for your MinePoS domain. Run these commands to generate the certificate:
-```
-service nginx stop
+```sh
+systemctl stop nginx
 letsencrypt certonly -d <domain>
-service nginx start
+systemctl stop nginx
 ```
 Replace <domain> with your MinePoS domain. On the second command, if it's your first time using letsencrypt, you'll get prompted, asking for your email. This is so letsencrypt can notify you when you need to renew your ssl. You can renew all your letsencrypt certificates via:
-```
+```sh
 letsencrypt renew
 ```
 
 # Nginx
 Once you've created the SSL certificates, setting up nginx is fairly straight forward. If you're on ubuntu, you'll want to place this file in /etc/nginx/sites-available (might be /etc/nginx/conf.d depending on setup), then symlink it to /etc/nginx/sites-enabled. If on centos, you only have to put the file in /etc/nginx/conf.d. You'll want to navigate to one of these folders (`cd <directory path>`), then run
-```
+```sh
 nano minepos.conf
 ```
 This will create a new file, in that file you'll want to paste (shift + insert) this
-```
+```nginx
 server {
     listen <ip>:80;
     server_name <domain>;
