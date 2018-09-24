@@ -13,7 +13,7 @@ To install the dependencies above, you'll first want to make sure you're logged 
 <details>
   <summary>Ubuntu Commands</summary>
   <pre>
-<code>apt -y install software-properties-common curl
+<code.class="language-sh">apt -y install software-properties-common curl
 LC_ALL=C.UTF-8 add-apt-repository -y ppa:ondrej/php
 curl -sS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash
 apt update
@@ -24,7 +24,7 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
 <details>
   <summary>CentOS Commands</summary>
   <pre>
-<code>yum -y install curl epel-release http://rpms.remirepo.net/enterprise/remi-release-7.rpm yum-utils
+<code.class="language-sh">yum -y install curl epel-release http://rpms.remirepo.net/enterprise/remi-release-7.rpm yum-utils
 yum-config-manager --enable remi-php72
 curl -sS https://downloads.mariadb.com/MariaDB/mariadb_repo_setup | sudo bash
 yum -y update
