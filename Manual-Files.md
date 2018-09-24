@@ -32,6 +32,8 @@ php artisan migrate --seed
 We'll then need to change some file permissions, which is done via this command:
 ```sh
 chmod -R 755 storage/* bootstrap/cache public/*
+chown -R www-data:www-data *
 ```
+> Replace `www-data` with `nginx` if on CentOS
 
 We can then continue onto the [webserver setup](https://github.com/MinePoS/Documentation/wiki/manual-setup).
