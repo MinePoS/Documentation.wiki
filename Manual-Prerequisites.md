@@ -33,4 +33,4 @@ curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/loca
   </pre>
 </details><br/>
 
-Once the dependencies are installed, you can move onto [installing the files](https://github.com/MinePoS/Documentation/wiki/installing-files).
+Once the dependencies are installed, you can move onto [setting up msyql](https://github.com/MinePoS/Documentation/wiki/setting-up-mysql).
