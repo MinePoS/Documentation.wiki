@@ -20,7 +20,7 @@ If you chose not to use a client, then you'll need to use either git bash, power
 First you'll want to install [git bash](https://gitforwindows.org/) like any other program (if using powershell, it should already be installed on your computer). Once installed, open it and run `ssh ip -p port`, replacing ip with the ip you wrote down earlier, and port with the port you wrote down earlier. If your host didn't supply a port, use 22. You can then press enter, and you'll be asked to type in a password. After typing it out, press enter once more, and you'll be in.
 
 ### Extra
-After you've logged into ssh for the first time, we suggest you secure your server. You can follow our guide, or look into other guides available on the internet.
+After you've logged into ssh for the first time, we suggest you secure your server. We provide an [extremely basic guide](https://github.com/MinePoS/Documentation/wiki/server-secure that includes setting up ssh keys and disabling password authentication, but this is not enough to rely on. You'll want to do your own research.
 
 **NOTE:** Some hosts will force you to change your password on first login, please note however, when typing your password out, no characters will appear on the screen, but you are typing.
 
