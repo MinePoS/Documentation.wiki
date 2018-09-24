@@ -2,12 +2,12 @@
 First we'll create a directory and download the latest MinePoS files, which can be done by entering the below commands:
 ```sh
 mkdir -p /var/www/minepos && cd /var/www/minepos
-wget https://github.com/MinePoS/Backend/archive/v0.0.6.zip
+wget https://github.com/MinePoS/Backend/archive/v0.0.7.zip
 ```
 You'll then want to unzip the files via:
 ```sh
-unzip v0.0.6.zip && rm v0.0.6.zip
-mv Backend-0.0.6/* . && rm -r Backend-0.0.6
+unzip v0.0.7.zip && rm v0.0.7.zip
+mv Backend-0.0.7/* . && rm -r Backend-0.0.7
 ```
 
 # Configuring
