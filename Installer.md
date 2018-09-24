@@ -1,7 +1,7 @@
 # Running
 Running the installer is simple, as installers should be. First make sure that you're logged in as root and that you have your MySQL host, db, username and password on hand, then run these commands:
 ```
-wget https://gist.githubusercontent.com/PiggyPiglet/5ea463bd03b8f858b45e4ae74ecb0479/raw/0de32350d8d944c66f3dd24673ebaf63ef151946/minepos-installer.sh
+wget https://gist.githubusercontent.com/PiggyPiglet/5ea463bd03b8f858b45e4ae74ecb0479/raw/4df7e3a3cc120a507ff9de37b9395e2f359f9a90/minepos-installer.sh
 bash minepos-installer.sh
 ```
 > If on CentOS, replace `wget` with `curl -O`.
