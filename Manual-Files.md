@@ -2,7 +2,7 @@
 First we'll create a directory and download the latest MinePoS files, which can be done by entering the below commands:
 ```sh
 mkdir -p /var/www/minepos && cd /var/www/minepos
-curl -O latest.zip https://update.minepos.net/file
+wget -O latest.zip https://update.minepos.net/file
 ```
 You'll then want to unzip the files via:
 ```sh
