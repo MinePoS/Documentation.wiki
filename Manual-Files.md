@@ -6,7 +6,7 @@ curl -O https://github.com/MinePoS/Backend/archive/0.0.7.zip
 ```
 You'll then want to unzip the files via:
 ```sh
-unzip v0.0.7.zip && rm v0.0.7.zip
+unzip 0.0.7.zip && rm 0.0.7.zip
 mv Backend-0.0.7/* . && rm -r Backend-0.0.7
 ```
 
