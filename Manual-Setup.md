@@ -5,7 +5,7 @@ systemctl stop nginx
 letsencrypt certonly -d <domain>
 systemctl stop nginx
 ```
-Replace <domain> with your MinePoS domain. On the second command, if it's your first time using letsencrypt, you'll get prompted, asking for your email. This is so letsencrypt can notify you when you need to renew your ssl. You can renew all your letsencrypt certificates via:
+Replace \<domain\> with your MinePoS domain. On the second command, if it's your first time using letsencrypt, you'll get prompted, asking for your email. This is so letsencrypt can notify you when you need to renew your ssl. You can renew all your letsencrypt certificates via:
 ```sh
 letsencrypt renew
 ```
