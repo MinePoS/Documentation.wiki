@@ -95,4 +95,4 @@ Finally, you can restart nginx to load your nginx config.
 service nginx restart
 ```
 
-Once you've restarted nginx, your done! MinePoS is installed, and you can login at https://<domain>/admin, with email: `admin@minepos.net`, and password: `password`. We suggest you change the password as soon as you login.
+Once you've restarted nginx, you're done! MinePoS is installed, and you can login at https://<domain>/admin, with email: `admin@minepos.net`, and password: `password`. We suggest you change the password as soon as you login.
