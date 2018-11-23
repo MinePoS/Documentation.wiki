@@ -81,7 +81,7 @@ server {
     }
 }
 ```
-You'll want to replace any occurrence of <domain>, with your MinePoS domain, and replace <ip> with your server's ip. If you're unsure of your server's ip, run `dig +short myip.opendns.com @resolver1.opendns.com` and it'll echo your ip.
+You'll want to replace any occurrence of \<domain\>, with your MinePoS domain, and replace \<ip\> with your server's ip. If you're unsure of your server's ip, run `dig +short myip.opendns.com @resolver1.opendns.com` and it'll echo your ip.
 
 <details>
   <summary>If you put your file in /etc/nginx/sites-available, run this command</summary>
@@ -95,4 +95,4 @@ Finally, you can restart nginx to load your nginx config.
 service nginx restart
 ```
 
-Once you've restarted nginx, you're done! MinePoS is installed, and you can login at https://<domain>/admin, with email: `admin@minepos.net`, and password: `password`. We suggest you change the password as soon as you login.
+Once you've restarted nginx, you're done! MinePoS is installed, and you can login at https://\<domain\>/admin, with email: `admin@minepos.net`, and password: `password`. We suggest you change the password as soon as you login.
